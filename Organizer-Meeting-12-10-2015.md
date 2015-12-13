@@ -66,9 +66,9 @@ Agenda
 Crane Count: 1000
 
 Action Items
-[ ] Get control of VegasTech slack
-[ ] Invite other meetup organizers into it
-[ ] Survey of Tech Organizers
-[ ] Budget for 2016
-[ ] Setup a Trello for Action Items - jimmy
-[ ] Put this in hackpad - jimmy
+- [ ] Get control of VegasTech slack
+- [ ] Invite other meetup organizers into it
+- [ ] Survey of Tech Organizers
+- [ ] Budget for 2016
+- [ ] Setup a Trello for Action Items - jimmy
+- [ ] Put this in hackpad - jimmy
